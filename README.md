@@ -14,11 +14,11 @@ x install controller-tools
 
 ## Code insight
 
-Total: **49,471** lines of code across **299** files in the top 5 languages.
+Total: **49,498** lines of code across **300** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 25,316 | 1 | 117 | 76 |
+| Yaml | 25,343 | 1 | 117 | 77 |
 | Go | 23,539 | 8,883 | 3,909 | 208 |
 | Sh | 202 | 161 | 69 | 9 |
 | Python | 177 | 79 | 54 | 4 |
@@ -41,28 +41,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.23.0` (2026-10-15)
-- **Last commit**: 2026-12-19
+- **Latest**: `envtest-v1.38.0` (2026-12-21)
+- **Last commit**: 2026-12-21
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 872 · **Forks**: 500 · **Open issues**: 517 · **Contributors**: 576
+- **Stars**: 872 · **Forks**: 500 · **Open issues**: 517 · **Contributors**: 577
 
 ## Totals (cumulative)
 
-- **Releases**: 101 · **Merged PRs**: 783 · **Open PRs**: 49 · **Closed issues**: 465 · **Open issues**: 52 · **Commits**: 1656
+- **Releases**: 102 · **Merged PRs**: 785 · **Open PRs**: 49 · **Closed issues**: 465 · **Open issues**: 52 · **Commits**: 1660
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 15 | 23 | 0 | 6 | 2 |
-| last60d | 2026-10-22 | 0 | 28 | 35 | 0 | 20 | 18 |
-| 90d | 2026-09-22 | 1 | 33 | 38 | 1 | 25 | 24 |
-| last180d | 2026-06-24 | 4 | 60 | 40 | 4 | 27 | 47 |
-| 360d | 2025-12-26 | 7 | 136 | 47 | 18 | 35 | 131 |
-| last720d | 2024-12-31 | 22 | 248 | 47 | 60 | 39 | 480 |
+| 30d | 2026-11-22 | 1 | 17 | 23 | 0 | 4 | 4 |
+| last60d | 2026-10-23 | 1 | 30 | 35 | 0 | 20 | 20 |
+| 90d | 2026-09-23 | 2 | 35 | 38 | 1 | 25 | 26 |
+| last180d | 2026-06-25 | 5 | 62 | 40 | 3 | 27 | 49 |
+| 360d | 2025-12-27 | 8 | 138 | 47 | 18 | 35 | 133 |
+| last720d | 2025-01-01 | 22 | 250 | 47 | 60 | 39 | 484 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for controller-tools lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:30:24Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:38:08Z._
