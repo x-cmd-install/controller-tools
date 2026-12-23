@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `envtest-v1.38.0` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 8
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 102 · **Merged PRs**: 785 · **Open PRs**: 49 · **Closed issues**: 465 · **Open issues**: 52 · **Commits**: 1660
+- **Releases**: 102 · **Merged PRs**: 786 · **Open PRs**: 48 · **Closed issues**: 466 · **Open issues**: 51 · **Commits**: 1662
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 17 | 23 | 0 | 4 | 4 |
-| last60d | 2026-10-23 | 1 | 30 | 35 | 0 | 20 | 20 |
-| 90d | 2026-09-23 | 2 | 35 | 38 | 1 | 25 | 26 |
-| last180d | 2026-06-25 | 5 | 62 | 40 | 3 | 27 | 49 |
-| 360d | 2025-12-27 | 8 | 138 | 47 | 18 | 35 | 133 |
-| last720d | 2025-01-01 | 22 | 250 | 47 | 60 | 39 | 484 |
+| 30d | 2026-11-23 | 1 | 5 | 22 | 0 | 1 | 5 |
+| last60d | 2026-10-24 | 1 | 31 | 34 | 0 | 20 | 21 |
+| 90d | 2026-09-24 | 2 | 36 | 37 | 1 | 25 | 27 |
+| last180d | 2026-06-26 | 5 | 61 | 39 | 3 | 27 | 50 |
+| 360d | 2025-12-28 | 8 | 139 | 46 | 18 | 35 | 134 |
+| last720d | 2025-01-02 | 22 | 251 | 46 | 61 | 38 | 486 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for controller-tools lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:38:08Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:06:34Z._
