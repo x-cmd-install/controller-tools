@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 6 | 17 | 0 | 1 | 6 |
-| last60d | 2026-10-30 | 1 | 31 | 35 | 0 | 16 | 19 |
-| 90d | 2026-09-30 | 2 | 36 | 38 | 1 | 25 | 26 |
-| last180d | 2026-07-02 | 4 | 60 | 40 | 3 | 27 | 48 |
-| 360d | 2026-01-03 | 8 | 140 | 47 | 18 | 35 | 135 |
-| last720d | 2025-01-08 | 22 | 248 | 47 | 60 | 38 | 482 |
+| 30d | 2026-11-30 | 1 | 6 | 17 | 0 | 1 | 6 |
+| last60d | 2026-10-31 | 1 | 31 | 35 | 0 | 16 | 19 |
+| 90d | 2026-10-01 | 2 | 36 | 38 | 1 | 25 | 26 |
+| last180d | 2026-07-03 | 4 | 60 | 40 | 3 | 27 | 48 |
+| 360d | 2026-01-04 | 8 | 140 | 47 | 18 | 35 | 135 |
+| last720d | 2025-01-09 | 22 | 248 | 47 | 60 | 38 | 482 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for controller-tools lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:01:04Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:08:48Z._
